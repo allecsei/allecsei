@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="assets/banner.svg" alt="allecsei — Lua Scripting • Tool Development • Modding" width="100%" />
+  <img src="assets/banner-2026-12-05.svg" alt="allecsei — Lua Scripting • Tool Development • Modding" width="100%" />
 </p>
 
 <p align="center">
