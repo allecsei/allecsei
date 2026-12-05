@@ -77,10 +77,61 @@ local allecsei = {
 
 <div align="center">
 
-**PulseMix** este aplicația la care lucrez în prezent.<br/>
-🚧 Proiectul e în plină dezvoltare — mai multe detalii, capturi de ecran și link-uri vor apărea aici în curând. Stay tuned! 👀
+### PulseMix — DJ & Broadcast Station
+Aplicație desktop pentru **mixat live** și **difuzare radio**, construită de la zero.<br/>
+🚧 Proiectul e în plină dezvoltare — funcțiile se schimbă și se adaugă constant.
+
+<br/>
+
+<img src="assets/pulsemix/main.png" alt="PulseMix — interfața principală" width="100%" />
 
 </div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎛️ Deck-uri & mixer
+- Mod cu **2 sau 4 deck-uri**, jog wheels și waveform-uri RGB (bass / medii / înalte)
+- **Hot cue**, loop, sampler, FX și pad-uri USER (8 pad-uri pe deck)
+- `SYNC`, `TAP`, `KEY LOCK`, pitch ajustabil
+- Mixer cu **GAIN, EQ (HI / MID / LOW), FILTER**, PFL și crossfader cu curbă
+- Ieșiri separate: master, boxe și căști
+
+</td>
+<td width="50%" valign="top">
+
+#### 📻 Broadcast & automix
+- Mod **ON AIR** pentru difuzare și **REC** pentru înregistrare
+- **Automix** cu tranziție reglabilă, beat-match și sortare după BPM
+- Panouri pentru invitați, sampler, microfon, FX și podcast
+- Bibliotecă cu foldere, playlist-uri, filtre, căutare, istoric redări și înregistrări
+- Coloane pentru BPM, key, durată și bitrate
+
+</td>
+</tr>
+</table>
+
+#### 🎨 Complet personalizabilă
+
+<table>
+<tr>
+<td width="50%"><img src="assets/pulsemix/skins.png" alt="PulseMix — skin-uri și aranjamente" /></td>
+<td width="50%"><img src="assets/pulsemix/themes.png" alt="PulseMix — teme și culori" /></td>
+</tr>
+<tr>
+<td valign="top">
+
+**8 skin-uri** (Pulse Neon, Classic Pro, Pulse Dark Red, Club Gold…) și **8 aranjamente** (Performance, Radio, Scratch, Mixer, Compact…)
+
+</td>
+<td valign="top">
+
+**Teme** gata făcute, **culori proprii** pentru fiecare deck, mărime interfață ajustabilă și control asupra elementelor afișate
+
+</td>
+</tr>
+</table>
 
 ---
 
