@@ -215,5 +215,5 @@ Interfețe grafice moderne, cu suport bilingv și teme ajustabile.
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0a1e,50:3d0010,100:12000a&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5a0014,50:1a0d33,100:0b1a4a&height=100&section=footer" alt="footer" />
 </p>
