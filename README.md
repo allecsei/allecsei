@@ -71,8 +71,14 @@ local allecsei = {
 ## 🎧 În lucru acum: PulseMix
 
 <p align="center">
+  <img src="assets/pulsemix/logo.png" alt="PulseMix" width="110" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-F7768E?style=for-the-badge" alt="În dezvoltare" />
-  <img src="https://img.shields.io/badge/Tip-Aplica%C8%9Bie-7AA2F7?style=for-the-badge" alt="Aplicație" />
+  <img src="https://img.shields.io/badge/Versiune-0.9.8-BB9AF7?style=for-the-badge" alt="Versiune 0.9.8" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7AA2F7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
+  <img src="https://img.shields.io/badge/Electron-33-9ECE6A?style=for-the-badge&logo=electron&logoColor=1a1b27" alt="Electron 33" />
 </p>
 
 <div align="center">
@@ -93,7 +99,7 @@ Aplicație desktop pentru **mixat live** și **difuzare radio**, construită de 
 
 #### 🎛️ Deck-uri & mixer
 - Mod cu **2 sau 4 deck-uri**, jog wheels și waveform-uri RGB (bass / medii / înalte)
-- **Hot cue**, loop, sampler, FX și pad-uri USER (8 pad-uri pe deck)
+- **Hot cue**, loop, sampler, **14 efecte FX** și pad-uri **USER** personalizabile
 - `SYNC`, `TAP`, `KEY LOCK`, pitch ajustabil
 - Mixer cu **GAIN, EQ (HI / MID / LOW), FILTER**, PFL și crossfader cu curbă
 - Ieșiri separate: master, boxe și căști
@@ -102,11 +108,30 @@ Aplicație desktop pentru **mixat live** și **difuzare radio**, construită de 
 <td width="50%" valign="top">
 
 #### 📻 Broadcast & automix
-- Mod **ON AIR** pentru difuzare și **REC** pentru înregistrare
+- **ON AIR** pe Icecast / ShoutCast, cu titlul piesei și remixul pe radio
+- **REC** pentru înregistrare și ascultători live
 - **Automix** cu tranziție reglabilă, beat-match și sortare după BPM
-- Panouri pentru invitați, sampler, microfon, FX și podcast
-- Bibliotecă cu foldere, playlist-uri, filtre, căutare, istoric redări și înregistrări
-- Coloane pentru BPM, key, durată și bitrate
+- Piesele cântate azi apar cu **roșu**, în listă și în Automix
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎙️ Voce, podcast & invitați
+- **Push To Talk** global (merge și în Discord / jocuri) și comutator **Voice ⇄ Music**
+- Reducere zgomot, ducking și audio de la PC pe emisie
+- **Podcast** cu melodie de fundal care coboară când vorbești
+- Până la **3 invitați live**, cu chat și permisiuni de muzică
+
+</td>
+<td width="50%" valign="top">
+
+#### 📚 Bibliotecă & descărcări
+- Browser ca în VirtualDJ: Calculator, foldere, playlist-uri, **filtre** și istoric pe zile
+- Analiză **BPM și tonalitate (Camelot)**, dubluri, piese compatibile
+- **Tag Editor** complet, cu copertă online și Discogs
+- Tab **Descarcă**: muzică de pe YouTube / SoundCloud cu **yt-dlp**, direct în folderul ales
 
 </td>
 </tr>
