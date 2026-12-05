@@ -68,6 +68,22 @@ local allecsei = {
 
 ---
 
+## 🎧 În lucru acum: PulseMix
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-F7768E?style=for-the-badge" alt="În dezvoltare" />
+  <img src="https://img.shields.io/badge/Tip-Aplica%C8%9Bie-7AA2F7?style=for-the-badge" alt="Aplicație" />
+</p>
+
+<div align="center">
+
+**PulseMix** este aplicația la care lucrez în prezent.<br/>
+🚧 Proiectul e în plină dezvoltare — mai multe detalii, capturi de ecran și link-uri vor apărea aici în curând. Stay tuned! 👀
+
+</div>
+
+---
+
 ## 🚀 Proiecte reprezentative
 
 <table>
@@ -100,11 +116,6 @@ Interfețe grafice moderne, cu suport bilingv și teme ajustabile.
 ---
 
 ## 📈 Statistici GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=allecsei&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allecsei&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=allecsei&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
