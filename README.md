@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:3d59a1&height=180&section=header&text=allecsei&fontSize=56&fontColor=c0caf5&animation=fadeIn&fontAlignY=36&desc=Lua%20Scripting%20%E2%80%A2%20Tool%20Development%20%E2%80%A2%20Modding&descAlignY=58&descSize=16" alt="allecsei banner" />
+  <img src="assets/banner.svg" alt="allecsei — Lua Scripting • Tool Development • Modding" width="100%" />
 </p>
 
 <p align="center">
@@ -215,5 +215,5 @@ Interfețe grafice moderne, cu suport bilingv și teme ajustabile.
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3d59a1,100:1a1b27&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0a1e,50:3d0010,100:12000a&height=100&section=footer" alt="footer" />
 </p>
