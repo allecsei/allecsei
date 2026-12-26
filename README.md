@@ -160,6 +160,95 @@ Aplicație desktop pentru **mixat live** și **difuzare radio**, construită de 
 
 ---
 
+## 🎬 În lucru acum: PulseRec
+
+<p align="center">
+  <img src="assets/pulserec/logo.png" alt="PulseRec" width="140" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-F7768E?style=for-the-badge" alt="În dezvoltare" />
+  <img src="https://img.shields.io/badge/Versiune-1.5-BB9AF7?style=for-the-badge" alt="Versiune 1.5" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7AA2F7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
+  <img src="https://img.shields.io/badge/C%2B%2B%20%2B%20.NET-10-9ECE6A?style=for-the-badge&logo=dotnet&logoColor=1a1b27" alt="C++ și .NET 10" />
+</p>
+
+<div align="center">
+
+### PulseRec — Capture. Replay. Stream.
+Aplicație desktop pentru **înregistrat jocuri**, **Instant Replay** și **transmisiuni live**, cu scene și surse ca în OBS.<br/>
+🚧 Proiectul e în plină dezvoltare — funcțiile se schimbă și se adaugă constant.
+
+<br/>
+
+<img src="assets/pulserec/main.png" alt="PulseRec — scene, surse, mixer audio și comenzi" width="100%" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎬 Scene & surse
+- **14 tipuri de surse**: display, fereastră, joc, cameră, imagine, text, media, browser, altă scenă…
+- Le muți și le redimensionezi **direct în imagine**, cu mouse-ul
+- **Tranziții** între scene: tăiere, estompare, glisare
+- **Mixer audio** cu volum separat pentru fiecare sursă de sunet
+
+</td>
+<td width="50%" valign="top">
+
+#### ⏺️ Înregistrare & Instant Replay
+- **MP4, MKV, MOV** cu H.264, HEVC sau AV1
+- Encodare pe placa video: **NVENC, AMF, Quick Sync**, cu x264 ca rezervă
+- **Instant Replay**: salvezi ce tocmai s-a întâmplat, dintr-o tastă
+- Protecție la blocare, împărțire automată și programare
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 Transmisiune live
+- **YouTube, Twitch, Kick, Facebook, Trovo** sau server propriu
+- Cheie de stream **criptată**, reconectare automată
+- Schimbi scena în timp ce ești live
+
+</td>
+<td width="50%" valign="top">
+
+#### 📊 Performanță & bibliotecă
+- **FPS în joc**, 1% low, 0.1% low și frame time, fără injectare în joc
+- Overlay în joc și contor FPS
+- **Bibliotecă** cu previzualizare, căutare și tăiere fără pierderi
+
+</td>
+</tr>
+</table>
+
+#### 🎨 Complet personalizabilă
+
+<table>
+<tr>
+<td width="50%"><img src="assets/pulserec/surse.png" alt="PulseRec — adaugă sursă" /></td>
+<td width="50%"><img src="assets/pulserec/teme.png" alt="PulseRec — teme și aspect" /></td>
+</tr>
+<tr>
+<td valign="top">
+
+**Adaugi surse** din listă sau cu click dreapta, iar aceeași sursă poate fi folosită în mai multe scene
+
+</td>
+<td valign="top">
+
+**10 teme**, culoare principală la alegere, mărimea interfeței, meniu care se ascunde singur; în **română** și **engleză**
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🚀 Proiecte reprezentative
 
 <table>
