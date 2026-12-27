@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/profil/antet-puls-telefon.svg" />
-    <img src="assets/profil/antet-puls.svg" alt="allecsei: Muzică, jocuri și web. Același puls." width="100%" />
+    <source media="(max-width: 640px)" srcset="assets/profil/antet-semnatura-telefon.svg" />
+    <img src="assets/profil/antet-semnatura.svg" alt="allecsei: Eu scriu codul. Pulsul vine de la sine." width="100%" />
   </picture>
 </p>
 
