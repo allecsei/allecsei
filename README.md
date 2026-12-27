@@ -20,13 +20,13 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/dark/pulsemix-telefon.webp" />
-    <img src="assets/dark/pulsemix.webp" alt="PulseMix: mixezi live și emiți la radio, din aceeași aplicație. 2 sau 4 deck-uri cu 14 efecte, On air pe Icecast și ShoutCast, Automix, până la 3 invitați live." width="100%" />
+    <source media="(max-width: 640px)" srcset="assets/dark/pulsemix-nou-telefon.webp" />
+    <img src="assets/dark/pulsemix-nou.webp" alt="PulseMix: mixezi live și emiți la radio, din aceeași aplicație. 2 sau 4 deck-uri cu 14 efecte, On air pe Icecast și ShoutCast, Automix, până la 3 invitați live." width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-0.9.8-C2304A?style=flat-square&labelColor=11111b" alt="Versiune 0.9.8" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-0.9.21-C2304A?style=flat-square&labelColor=11111b" alt="Versiune 0.9.21" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2304A?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-Electron%2033-C2304A?style=flat-square&labelColor=11111b" alt="Tehnologie Electron 33" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-C2304A?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
@@ -77,11 +77,11 @@
 
 **8 skin-uri** (Pulse Neon, Classic Pro, Pulse Dark Red, Club Gold…) și **8 aranjamente** (Performance, Radio, Scratch, Mixer, Compact…)
 
-<img src="assets/pulsemix/skins.png" alt="PulseMix, skin-uri și aranjamente" width="100%" />
+<img src="assets/pulsemix/interfete.webp" alt="PulseMix, alegerea interfeței și a aranjamentului" width="100%" />
 
 **Teme** gata făcute, **culori proprii** pentru fiecare deck, mărime ajustabilă și control asupra elementelor afișate
 
-<img src="assets/pulsemix/themes.png" alt="PulseMix, teme și culori" width="100%" />
+<img src="assets/pulsemix/neon.webp" alt="PulseMix cu interfața Pulse Neon" width="100%" />
 
 </details>
 
@@ -95,7 +95,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.5-8E3FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.5" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-1.5.2-8E3FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.5.2" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-8E3FD6?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20.NET%2010-8E3FD6?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și .NET 10" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-8E3FD6?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
@@ -161,7 +161,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.1-3355D8?style=flat-square&labelColor=11111b" alt="Versiune 1.1" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-1.1.0-3355D8?style=flat-square&labelColor=11111b" alt="Versiune 1.1.0" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3355D8?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-Electron%20%C8%99i%20TypeScript-3355D8?style=flat-square&labelColor=11111b" alt="Tehnologie Electron și TypeScript" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-3355D8?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
