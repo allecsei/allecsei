@@ -177,7 +177,7 @@
 #### Timeline
 
 - Mai multe piste **video și audio**, cu tăieturi precise la cadru
-- **Lamă, Ripple, Roll, Slip și Slide**, tăieturi J și L, magnet și marcaje
+- Unelte cu nume clare: **Foarfecă, Fără goluri, Mută tăietura, Alt moment, Mută între**, tăieturi J și L, magnet și marcaje
 - Mod de inserare sau suprascriere, viteză reglabilă, undo
 
 #### Efecte și tranziții
