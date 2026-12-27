@@ -249,6 +249,93 @@ Aplicație desktop pentru **înregistrat jocuri**, **Instant Replay** și **tran
 
 ---
 
+## 🌐 În lucru acum: PulseOne
+
+<p align="center">
+  <img src="assets/pulseone/logo.png" alt="PulseOne" width="140" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-F7768E?style=for-the-badge" alt="În dezvoltare" />
+  <img src="https://img.shields.io/badge/Versiune-1.1-BB9AF7?style=for-the-badge" alt="Versiune 1.1" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7AA2F7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
+  <img src="https://img.shields.io/badge/Electron%20%2B%20TypeScript-Chromium-9ECE6A?style=for-the-badge&logo=typescript&logoColor=1a1b27" alt="Electron și TypeScript, pe bază de Chromium" />
+</p>
+
+<div align="center">
+
+### PulseOne — Browse Beyond Limits.
+Browser desktop pe bază de Chromium, axat pe **confidențialitate**, **viteză** și **personalizare**.<br/>
+🚧 Proiectul e în plină dezvoltare — funcțiile se schimbă și se adaugă constant.
+
+<br/>
+
+<img src="assets/pulseone/main.png" alt="PulseOne — pagina de start Pulse Home" width="100%" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ Pulse Shield
+- Blochează **reclame, trackere și site-uri periculoase** înainte să fie descărcate
+- Liste **EasyList, EasyPrivacy și uBlock**, plus regulile tale
+- Statistici reale și control separat pentru fiecare site
+
+</td>
+<td width="50%" valign="top">
+
+#### 🔒 Confidențialitate
+- **Ferestre private**, HTTPS prioritar și cookie-uri terțe blocate
+- Permisiuni alese pentru fiecare site
+- **Manager de parole** criptat, cu parolă principală opțională
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🗂️ Taburi & profiluri
+- **Grupuri**, culori, taburi verticale, fixare și previzualizare
+- Taburile nefolosite **adorm** și eliberează memorie
+- Profiluri separate, cu propriile marcaje, istoric și teme
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧩 Extensii & unelte
+- Extensii din **Chrome Web Store** (majoritatea sunt compatibile)
+- **Descărcări** cu pauză și reluare, marcaje, istoric, manager de activități
+- **VPN** prin WireGuard, cu configurația furnizorului tău
+
+</td>
+</tr>
+</table>
+
+#### 🎨 Complet personalizabil
+
+<table>
+<tr>
+<td width="50%"><img src="assets/pulseone/teme.png" alt="PulseOne — teme și culori în Pulse Studio" /></td>
+<td width="50%"><img src="assets/pulseone/shield.png" alt="PulseOne — setările Pulse Shield" /></td>
+</tr>
+<tr>
+<td valign="top">
+
+**8 teme** și una proprie, culori, fundaluri, poziția taburilor și butoanele din bară; în **română** și **engleză**
+
+</td>
+<td valign="top">
+
+**Protecția o alegi tu**: ce se blochează, ce liste se folosesc și pe ce site-uri se oprește
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🚀 Proiecte reprezentative
 
 <table>
