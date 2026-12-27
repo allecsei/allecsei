@@ -178,6 +178,7 @@
 
 - Mai multe piste **video și audio**, cu tăieturi precise la cadru
 - Unelte cu nume clare: **Foarfecă, Fără goluri, Mută tăietura, Alt moment, Mută între**, tăieturi J și L, magnet și marcaje
+- **Format de imagine** schimbat oricând: 16:9, 9:16, 1:1, 4:5 și altele
 - Mod de inserare sau suprascriere, viteză reglabilă, undo
 
 #### Efecte și tranziții
