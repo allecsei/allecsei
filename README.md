@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-0.9.21-C2304A?style=flat-square&labelColor=11111b" alt="Versiune 0.9.21" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-0.9.22-C2304A?style=flat-square&labelColor=11111b" alt="Versiune 0.9.22" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2304A?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-Electron%2033-C2304A?style=flat-square&labelColor=11111b" alt="Tehnologie Electron 33" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-C2304A?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
@@ -148,6 +148,72 @@
 **10 teme**, culoare principală la alegere, mărimea interfeței și meniu care se ascunde singur; în **română** și **engleză**
 
 <img src="assets/pulserec/teme.png" alt="PulseRec, teme și aspect" width="100%" />
+
+</details>
+
+<br/>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/dark/pulsestudio-telefon.webp" />
+    <img src="assets/dark/pulsestudio.webp" alt="PulseStudio: montezi video, de la prima tăietură la export. Timeline pe mai multe piste, 107 efecte și 40 de filtre, 140 de tranziții, export pentru YouTube, TikTok și Instagram." width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Versiune-0.3.0-6A4BE0?style=flat-square&labelColor=11111b" alt="Versiune 0.3.0" height="24" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-6A4BE0?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
+  <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-6A4BE0?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
+  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-6A4BE0?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
+</p>
+
+<details>
+<summary><b>Toate funcțiile PulseStudio</b></summary>
+
+<br/>
+
+**Create Without Limits.** Editor video nativ pentru Windows: tai, adaugi efecte, tranziții și titluri, apoi exporți.
+
+#### Timeline
+
+- Mai multe piste **video și audio**, cu tăieturi precise la cadru
+- **Lamă, Ripple, Roll, Slip și Slide**, tăieturi J și L, magnet și marcaje
+- Mod de inserare sau suprascriere, viteză reglabilă, undo
+
+#### Efecte și tranziții
+
+- **107 efecte**: culoare, lumină, glitch, retro, distorsiune, ninsoare, ploaie, chroma key
+- **40 de filtre** gata făcute: Cinematic, Cyberpunk, Noir, Anime, Casetă VHS…
+- **140 de tranziții**, de la dizolvare la cub 3D, whip pan și film ars
+- **Cadre-cheie** pentru poziție, scară, volum și parametrii efectelor
+
+#### Titluri și sunet
+
+- Titluri cu **gradient, contur, umbră** și animații
+- Subtitrări **SRT și VTT**, import și export
+- Volum și balans animate, treceri fine, **forme de undă**
+
+#### Export
+
+- **MP4, MOV, MKV, WebM, GIF, PNG** și doar audio
+- Presetări pentru **YouTube, TikTok și Instagram**
+- Coadă de randare, limită de mărime, fundal transparent
+- Fiecare fișier e **verificat** la final
+
+</details>
+
+<details>
+<summary><b>Capturi PulseStudio</b></summary>
+
+<br/>
+
+**Biblioteca de efecte**, pe categorii, cu favorite și previzualizare animată; în **română** și **engleză**
+
+<img src="assets/pulsestudio/efecte.webp" alt="PulseStudio, biblioteca de efecte" width="100%" />
+
+**Tranzițiile** se văd direct în previzualizare, exact cum vor fi exportate
+
+<img src="assets/pulsestudio/tranzitii.webp" alt="PulseStudio, o tranziție între două clipuri" width="100%" />
 
 </details>
 
