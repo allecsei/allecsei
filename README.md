@@ -299,6 +299,72 @@
 
 <p align="center">
   <picture>
+    <source media="(max-width: 640px)" srcset="assets/dark/pulsemp-telefon.webp" />
+    <img src="assets/dark/pulsemp.webp" alt="PulseMP Launcher: intri pe SA-MP direct, fără samp.exe. Listă live de servere open.mp, moduri Lua, CLEO și ASI, componente instalate automat, Mod sigur și verificarea fișierelor jocului." width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Versiune-1.3.0-A92FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.3.0" height="24" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-A92FD6?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
+  <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-A92FD6?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
+  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-A92FD6?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
+</p>
+
+<details>
+<summary><b>Toate funcțiile PulseMP Launcher</b></summary>
+
+<br/>
+
+**Connect Without Limits.** Launcher pentru GTA San Andreas multiplayer (SA-MP și open.mp), care pornește singur jocul.
+
+#### Servere
+
+- **Listă live** de la open.mp, cu căutare, filtre, favorite, istoric și LAN
+- Banner, jucători, reguli și **grafic de ping** pentru fiecare server
+- **Conectare directă** după adresă și import de favorite din SA-MP
+
+#### Joc și moduri
+
+- Pornește jocul cu numele tău, **fără `samp.exe`** și fără launcherul open.mp
+- Mai multe **foldere de joc**, fiecare cu modurile lui, și copii separate
+- Moduri **Lua, CLEO și ASI** pornite sau oprite separat, cu bibliotecile lipsă semnalate
+
+#### Componente
+
+- **CLEO 5, MoonLoader, mimgui și SAMP.Lua**, instalate automat de la autorii lor și verificate
+- Bibliotecile Microsoft necesare, cu semnătura verificată
+- Modurile tale, instalate singure din `PulseMP_Pack.zip`
+
+#### Siguranță și diagnosticare
+
+- **Modul sigur** oprește toate modurile pentru o sesiune, apoi le pornește la loc
+- Verifică și repară fișierele jocului cu **SHA-256**
+- Detectează blocările, face rapoarte fără date personale și ține statistici de joc
+
+Ai nevoie de copia ta de GTA San Andreas 1.0 și de clientul SA-MP. PulseMP nu e afiliat cu Rockstar Games, Take-Two, SA-MP sau open.mp.
+
+</details>
+
+<details>
+<summary><b>Capturi și teme PulseMP Launcher</b></summary>
+
+<br/>
+
+**Componentele** se instalează pe seturi, Minim, Standard sau Avansat, ori una câte una
+
+<img src="assets/pulsemp/componente.webp" alt="PulseMP Launcher, seturile și componentele" width="100%" />
+
+**6 teme** și una personalizată, mărimea interfeței; în **română** și **engleză**
+
+<img src="assets/pulsemp/teme.webp" alt="PulseMP Launcher, teme și setări" width="100%" />
+
+</details>
+
+<br/>
+
+<p align="center">
+  <picture>
     <source media="(max-width: 640px)" srcset="assets/dark/lua-telefon.webp" />
     <img src="assets/dark/lua.webp" alt="Lua și modding: Helper-Menu, Utility Scripts și Custom UI pentru SA-MP. Lucrez cu Lua, MoonLoader, MImGui, Dear ImGui, CLEO, Sanny Builder, luac, inicfg, lib.samp.events, VS Code, Git și GitHub." width="100%" />
   </picture>
