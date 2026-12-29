@@ -321,7 +321,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.3.1-A92FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.3.1" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-1.3.2-A92FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.3.2" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-A92FD6?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-A92FD6?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-A92FD6?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
