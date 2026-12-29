@@ -51,7 +51,7 @@
 
 - **ON AIR** pe Icecast / ShoutCast, cu titlul piesei și remixul pe radio
 - **REC** pentru înregistrare și ascultători live
-- **Automix** cu tranziție reglabilă, beat-match și sortare după BPM
+- **Automix** fără limită de piese, cu tranziție **Smart**, beat-match, sortare după BPM și timpul total al listei
 - Piesele cântate azi apar cu **roșu**, în listă și în Automix
 
 #### Voce, podcast și invitați
@@ -161,7 +161,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-0.3.0-6A4BE0?style=flat-square&labelColor=11111b" alt="Versiune 0.3.0" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-0.5.1-6A4BE0?style=flat-square&labelColor=11111b" alt="Versiune 0.5.1" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-6A4BE0?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-6A4BE0?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-6A4BE0?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
@@ -178,7 +178,8 @@
 
 - Mai multe piste **video și audio**, cu tăieturi precise la cadru
 - Unelte cu nume clare: **Foarfecă, Fără goluri, Mută tăietura, Alt moment, Mută între**, tăieturi J și L, magnet și marcaje
-- **Format de imagine** schimbat oricând: 16:9, 9:16, 1:1, 4:5 și altele
+- **Format de imagine** schimbat oricând: 16:9, 9:16, 1:1, 4:5, 21:9 sau altă mărime, cu **Umple cadrul** și **Arată toată imaginea**
+- **Panou Media** cu carduri mari, filtre la un clic și buton + care pune clipul pe timeline
 - Mod de inserare sau suprascriere, viteză reglabilă, undo
 
 #### Efecte și tranziții
@@ -200,6 +201,7 @@
 - Presetări pentru **YouTube, TikTok și Instagram**
 - Coadă de randare, limită de mărime, fundal transparent
 - Fiecare fișier e **verificat** la final
+- **Actualizări** găsite, verificate și instalate direct din program
 
 </details>
 
@@ -228,7 +230,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.1.0-3355D8?style=flat-square&labelColor=11111b" alt="Versiune 1.1.0" height="24" />
+  <img src="https://img.shields.io/badge/Versiune-1.3.1-3355D8?style=flat-square&labelColor=11111b" alt="Versiune 1.3.1" height="24" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3355D8?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
   <img src="https://img.shields.io/badge/Tehnologie-Electron%20%C8%99i%20TypeScript-3355D8?style=flat-square&labelColor=11111b" alt="Tehnologie Electron și TypeScript" height="24" />
   <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-3355D8?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
@@ -258,6 +260,13 @@
 - **Grupuri**, culori, taburi verticale, fixare și previzualizare
 - Taburile nefolosite **adorm** și eliberează memorie
 - Profiluri separate, cu propriile marcaje, istoric și teme
+- **Bară laterală** care se restrânge și marcaje aranjate liber, cu iconițe proprii
+
+#### Pagina de start
+
+- **Ceas în 10 forme**: simplu, cartonașe, afișaj electronic, inel, cu limbi…
+- Îl tragi cu mouse-ul **oriunde pe pagină** și alegi formatul orei și al datei
+- Căutare, scurtături și vreme
 
 #### Extensii și unelte
 
@@ -274,11 +283,15 @@
 
 **8 teme** și una proprie, culori, fundaluri, poziția taburilor și butoanele din bară; în **română** și **engleză**
 
-<img src="assets/pulseone/teme.png" alt="PulseOne, teme și culori în Pulse Studio" width="100%" />
+<img src="assets/pulseone/teme.webp" alt="PulseOne, teme și culori în Pulse Studio" width="100%" />
 
 **Protecția o alegi tu**: ce se blochează, ce liste se folosesc și pe ce site-uri se oprește
 
-<img src="assets/pulseone/shield.png" alt="PulseOne, setările Pulse Shield" width="100%" />
+<img src="assets/pulseone/shield.webp" alt="PulseOne, setările Pulse Shield" width="100%" />
+
+**Ceasul** de pe pagina de start, aici în două culori
+
+<img src="assets/pulseone/ceas.webp" alt="PulseOne, pagina de start cu ceas în două culori" width="100%" />
 
 </details>
 
