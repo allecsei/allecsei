@@ -26,10 +26,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-0.9.23-C2304A?style=flat-square&labelColor=11111b" alt="Versiune 0.9.23" height="24" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-C2304A?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
-  <img src="https://img.shields.io/badge/Tehnologie-Electron%2033-C2304A?style=flat-square&labelColor=11111b" alt="Tehnologie Electron 33" height="24" />
-  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-C2304A?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
+  <img src="assets/insigne/versiune-pulsemix.svg" alt="Versiune 0.9.23" height="24" />
+  <img src="assets/insigne/windows-pulsemix.svg" alt="Windows 10 | 11" height="24" />
+  <img src="assets/insigne/tehnologie-pulsemix.svg" alt="Tehnologie Electron 33" height="24" />
+  <img src="assets/insigne/status-pulsemix.svg" alt="Status În dezvoltare" height="24" />
 </p>
 
 <details>
@@ -95,10 +95,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.5.2-8E3FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.5.2" height="24" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-8E3FD6?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
-  <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20.NET%2010-8E3FD6?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și .NET 10" height="24" />
-  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-8E3FD6?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
+  <img src="assets/insigne/versiune-pulserec.svg" alt="Versiune 1.5.2" height="24" />
+  <img src="assets/insigne/windows-pulserec.svg" alt="Windows 10 | 11" height="24" />
+  <img src="assets/insigne/tehnologie-pulserec.svg" alt="Tehnologie C++ și .NET 10" height="24" />
+  <img src="assets/insigne/status-pulserec.svg" alt="Status În dezvoltare" height="24" />
 </p>
 
 <details>
@@ -161,11 +161,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-0.5.2-6A4BE0?style=flat-square&labelColor=11111b" alt="Versiune 0.5.2" height="24" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-6A4BE0?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
-  <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-6A4BE0?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
-  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-6A4BE0?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
-  <a href="https://github.com/allecsei/PulseHub/releases/download/pulsestudio/PulseStudio_Setup.exe"><img src="assets/dark/descarca-mic-pulsestudio.svg" alt="Descarcă PulseStudio pentru Windows" height="24" /></a>
+  <img src="assets/insigne/versiune-pulsestudio.svg" alt="Versiune 0.5.2" height="24" />
+  <img src="assets/insigne/windows-pulsestudio.svg" alt="Windows 10 | 11" height="24" />
+  <img src="assets/insigne/tehnologie-pulsestudio.svg" alt="Tehnologie C++ și Qt 6" height="24" />
+  <img src="assets/insigne/status-pulsestudio.svg" alt="Status În dezvoltare" height="24" />
+  <a href="https://github.com/allecsei/PulseHub/releases/download/pulsestudio/PulseStudio_Setup.exe"><img src="assets/insigne/descarca-pulsestudio.svg" alt="Descarcă PulseStudio pentru Windows" height="24" /></a>
 </p>
 
 <details>
@@ -231,11 +231,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.3.2-3355D8?style=flat-square&labelColor=11111b" alt="Versiune 1.3.2" height="24" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-3355D8?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
-  <img src="https://img.shields.io/badge/Tehnologie-Electron%20%C8%99i%20TypeScript-3355D8?style=flat-square&labelColor=11111b" alt="Tehnologie Electron și TypeScript" height="24" />
-  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-3355D8?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
-  <a href="https://github.com/allecsei/PulseHub/releases/download/pulseone/PulseOneSetup.exe"><img src="assets/dark/descarca-mic-pulseone.svg" alt="Descarcă PulseOne pentru Windows" height="24" /></a>
+  <img src="assets/insigne/versiune-pulseone.svg" alt="Versiune 1.3.2" height="24" />
+  <img src="assets/insigne/windows-pulseone.svg" alt="Windows 10 | 11" height="24" />
+  <img src="assets/insigne/tehnologie-pulseone.svg" alt="Tehnologie Electron și TypeScript" height="24" />
+  <img src="assets/insigne/status-pulseone.svg" alt="Status În dezvoltare" height="24" />
+  <a href="https://github.com/allecsei/PulseHub/releases/download/pulseone/PulseOneSetup.exe"><img src="assets/insigne/descarca-pulseone.svg" alt="Descarcă PulseOne pentru Windows" height="24" /></a>
 </p>
 
 <details>
@@ -307,11 +307,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Versiune-1.3.2-A92FD6?style=flat-square&labelColor=11111b" alt="Versiune 1.3.2" height="24" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-A92FD6?style=flat-square&labelColor=11111b" alt="Windows 10 | 11" height="24" />
-  <img src="https://img.shields.io/badge/Tehnologie-C%2B%2B%20%C8%99i%20Qt%206-A92FD6?style=flat-square&labelColor=11111b" alt="Tehnologie C++ și Qt 6" height="24" />
-  <img src="https://img.shields.io/badge/Status-%C3%8En%20dezvoltare-A92FD6?style=flat-square&labelColor=11111b" alt="Status În dezvoltare" height="24" />
-  <a href="https://github.com/allecsei/PulseHub/releases/download/pulsemp/PulseMP_Setup.exe"><img src="assets/dark/descarca-mic-pulsemp.svg" alt="Descarcă PulseMP Launcher pentru Windows" height="24" /></a>
+  <img src="assets/insigne/versiune-pulsemp.svg" alt="Versiune 1.3.2" height="24" />
+  <img src="assets/insigne/windows-pulsemp.svg" alt="Windows 10 | 11" height="24" />
+  <img src="assets/insigne/tehnologie-pulsemp.svg" alt="Tehnologie C++ și Qt 6" height="24" />
+  <img src="assets/insigne/status-pulsemp.svg" alt="Status În dezvoltare" height="24" />
+  <a href="https://github.com/allecsei/PulseHub/releases/download/pulsemp/PulseMP_Setup.exe"><img src="assets/insigne/descarca-pulsemp.svg" alt="Descarcă PulseMP Launcher pentru Windows" height="24" /></a>
 </p>
 
 <details>
