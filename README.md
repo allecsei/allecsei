@@ -308,7 +308,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/insigne/versiune-pulsemp.svg" alt="Versiune 1.3.2" height="24" />
+  <img src="assets/insigne/versiune-pulsemp.svg" alt="Versiune 1.3.3" height="24" />
   <img src="assets/insigne/windows-pulsemp.svg" alt="Windows 10 | 11" height="24" />
   <img src="assets/insigne/tehnologie-pulsemp.svg" alt="Tehnologie C++ și Qt 6" height="24" />
   <img src="assets/insigne/status-pulsemp.svg" alt="Status În dezvoltare" height="24" />
