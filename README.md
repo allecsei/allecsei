@@ -30,6 +30,7 @@
   <img src="assets/insigne/windows-pulsemix.svg" alt="Windows 10 | 11" height="24" />
   <img src="assets/insigne/tehnologie-pulsemix.svg" alt="Tehnologie Electron 33" height="24" />
   <img src="assets/insigne/status-pulsemix.svg" alt="Status În dezvoltare" height="24" />
+  <a href="https://github.com/allecsei/PulseHub/releases/download/pulsemix/PulseMix_Setup.exe"><img src="assets/insigne/descarca-pulsemix.svg" alt="Descarcă PulseMix pentru Windows" height="24" /></a>
 </p>
 
 <details>
